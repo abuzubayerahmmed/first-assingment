@@ -48,12 +48,13 @@ cursor: pointer;
 .hdr .navigation button:hover{
     background-color: rgb(59, 66, 35);
 }
-section{
+.bannr{
     border: 1px solid #000000;
     width: 1600px;
     height:674px ;
     padding: 115px 415px 179px 415px;
     background-image: url(assets/hero-bg.png);
+    background-repeat:no-repeat
 }
 .section .banner{
   text-align: center;
@@ -152,7 +153,10 @@ margin-bottom: 16px;
     justify-content: center;
     align-items: center;
     gap: 10px;
-   
+    cursor: pointer;  
+}
+.section .banner .btn2:hover{
+    background-color:rgb(70, 61, 49);
 }
 .section .banner .btn3{
     width: 198px;
@@ -168,4 +172,80 @@ margin-bottom: 16px;
     justify-content: center;
     align-items: center;
     gap: 10px;
+    cursor: pointer;
+}
+.section .banner .btn3:hover{
+    background-color:rgb(154, 136, 38);
+}
+.info{
+    width: 1360px;
+    height: 153px;
+    margin: 0 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+.notes .info h1{
+    font-size: 48px;
+    color: #001931;
+    margin-bottom: 16px;
+}
+.notes .info p{
+    font-size: 16px;
+    color: #627382;
+    line-height: 20px;
+    
+}
+.notes .card{
+ margin: 44px 120px 0px 120px;
+ display: flex;
+ text-align: center;
+ gap: 24px;
+}
+.card-container{
+    width: 322px;
+    height: 300px;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(24, 23, 23, 0.06);
+    
+    padding: 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.icon-circle{
+    width: 60px;
+    height: 60px;
+    background: #ff4d4d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-bottom: 16px;
+    
+}
+.notes .card img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:#FFFFFF;
+    width: 32px;
+    height: 32px;
+    
+
+}
+.card-container h3{
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+.card-container p{
+    color:#627382;
+    line-height: 20px;
 }
