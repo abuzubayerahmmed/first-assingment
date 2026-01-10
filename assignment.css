@@ -219,6 +219,9 @@ margin-bottom: 16px;
     justify-content: center;
     align-items: center;
 }
+.card-container:hover{
+    background-color: #d8dfe4;
+}
 .icon-circle{
     width: 60px;
     height: 60px;
@@ -248,4 +251,56 @@ margin-bottom: 16px;
 .card-container p{
     color:#627382;
     line-height: 20px;
+}
+.brain-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:60px;
+}
+.brain-container .brain-img{
+    width: 600px;
+    height: 600px;
+    margin: 120px 0 120px 120px;
+    border-radius: 12px;
+}
+.brain-container .brain-info{
+    flex-direction: column;
+}
+.brain-container .brain-info .heading1{
+    color: #30B868;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+.brain-text h1{
+color:#001931;
+text-transform: capitalize;
+font-size: 48PX;
+height: 117px;
+width: 700px;
+margin-bottom: 16px;
+
+}
+.brain-text .brain-paragraph{
+    color: #627382;
+    line-height: 20px;
+    margin-bottom: 40px;
+    width: 700px;
+    height: 60px;
+    text-align: left;
+}
+.brain-column .brain-column1{
+    display: flex;
+    gap: 6px;
+    margin-bottom:16px ;
+
+}
+.brain-column .brain-column1 p{
+    color:#001931;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+
 }
